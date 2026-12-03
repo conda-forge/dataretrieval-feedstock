@@ -1,5 +1,5 @@
 {% set name = "dataretrieval" %}
-{% set version = "1.4.0" %}
+{% set version = "1.5.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/dataretrieval-{{ version }}.tar.gz
-  sha256: 77789b41e6dfacc6725cb84a687a6a60acc83ab406874126130d2741d486344b
+  sha256: 5119cc93f6497f8e6650d9e9852d129a99c7c9a02c7b8fc66038abdf1cfa8f95
 
 build:
   noarch: python
